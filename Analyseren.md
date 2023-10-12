@@ -4,7 +4,7 @@ Analyseren - bijvoorbeeld: grip krijgen op een taak door gesprekken met een opdr
 
 ### 1.1.1 Briefing
 
-- Op maandag 25 september hebben we na het kiezen van opdrachtgever gelijk een meeting gehouden met onze nieuwe gekozen opdrachtgever INK. Hier zijn we gaan verzamelen ons projectgroep Fatih, Arexan, Suus, Anouk en Cyd als begeleidster. Deze briefing hebben wij online gedaan, samen met 2 medewerkers en de teamleider van INK. 
+- Op maandag 25 september hebben we na het kiezen van opdrachtgever gelijk een meeting gehouden met onze nieuwe gekozen opdrachtgever INK. Hier zijn we gaan verzamelen ons projectgroep Fatih, Arexan, Suus, Anouk, Jalal en Cyd als begeleidster. Deze briefing hebben wij online gedaan, samen met 2 medewerkers en de teamleider van INK. 
 
 Hierbij kregen wij onze eerste introductie van het project en zijn we goed geïnformeerd over wie zij zijn en wat ze van ons verwachten. Dit was een zeer interessant gesprek, aangezien dit project echt is gefocust om het leven van de kinderen in Brazilië op te bloeien, doormiddel van een voetbalclub te creëren.
 
@@ -12,12 +12,9 @@ Aan ons de taak om van hun verhaal, een mooie dynamische website te realiseren d
 
 ### 1.1.2 Debriefing
 
-- Na de meeting hebben we samen met ons groepje de debriefing gaan schrijven en hebben we afgesproken wie in een groepje wil werken en wie zelfstandig aan de slag wil. 
+- Na de meeting hebben we samen met ons groepje de debriefing gaan schrijven en hebben we afspraken gemaakt onderling.
 
 Link naar Debriefing document: [Debriefing-INK](https://icthva-my.sharepoint.com/:w:/r/personal/jalal_toufik_hva_nl/Documents/Chatbestanden%20van%20Microsoft%20Teams/Debriefing%20-%20INK%20-%20LamaLama.docx?d=wcc2dae769bb44925bb706335bfea0e17&csf=1&web=1&e=Rju8ct)
-
-
-
 
 
 ***
