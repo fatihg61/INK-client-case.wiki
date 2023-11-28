@@ -5,10 +5,9 @@ Datum: Woensdag 11 oktober
 ## Rolverdeling
 
 
-* fatih: Main bouwen en stylen 
+* fatih: Sponsor page bouwen/ Testen/ en helpen met Main bouwen en stylen 
 * Arexan: Promise page bouwen/stylen 
 * Jalal: Projectleider (basis in Hygraph zetten) / Main bouwen en stylen 
-* Suus: Sponsor now page bouwen en stylen
 * Anouk: About page bouwen en stylen
 
 ***
@@ -27,7 +26,8 @@ Datum: Woensdag 11 oktober
 * De Main page is voor een deel af, wij hebben besloten om de animatie uit te stellen. Deze keuze hebben we gemaakt vanwege tijdnood. 
 * De About page is voor de desktop versie helemaal af, op 1 afbeelding na. De mobile-version moeten nog een paar dingen voor gebeuren. 
 * De Promise page is helemaal gebouwd, nu moet de styling hiervan nog worden uitgevoerd. Dit moet hierna nog verwerkt worden in de wiki. 
-* De Sponsor page is voor het ontwerp af, het bouwen en de styling hiervan moet nog worden gedaan. 
+* De Sponsor page af
+* De Testen is af
 * Het integreren is al gelukt via Vercel. 
 
 
@@ -36,7 +36,6 @@ Datum: Woensdag 11 oktober
 * De wiki moet nog worden bijgehouden. (Iedereen moet zijn werk beschrijven en toelichten).  (Iedereen) 
 * De Readme moet worden ingevuld, deze moet duidelijk zijn voor de opdrachtgever.  (Arexan) 
 * Projectboard moet worden opgeschoond. (Jalal) 
-* Testfase uitvoeren (Anouk) 
 * Html valideren (Suus) 
 * Code refacteren (Fatih) 
 
